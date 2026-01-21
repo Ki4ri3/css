@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(162, 94, 189);
+}
+
+#par1{
+    background-color: burlywood;
+    font-size: 25px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+#par2{
+    color: orange;
+    font-size: 22px;
+    background-color: cyan;
+    padding: 10px;
+    text-transform: uppercase;
+    text-decoration: underline;text-align: end;
+
+}
+#par3{
+    color: blue;
+    background-color: yellowgreen;
+    text-decoration: overline;
+    font-size: 35px;
+    padding: 10px;
+    text-align: center;
+}
+.myparagraph{
+    color: brown;
+    padding: 15px;
+    background-color: chartreuse;
+    font-size: 25px;
+
+}
+.dives1{
+    background-color: blanchedalmond;
+    font-size: 20px;
+    color: rgb(5, 5, 153);
+    text-decoration: underline;
+    text-transform: uppercase;
+    padding:14px
+}
+
+
